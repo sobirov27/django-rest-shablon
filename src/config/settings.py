@@ -35,14 +35,14 @@ INSTALLED_APPS = [
     # my apps
     'apps.users',
     'apps.utils',
-    'apps.book',
 
+    
     # installed apps
     'import_export',
     'corsheaders',
     'rest_framework_simplejwt',
     'rest_framework',
-    'django_elasticsearch_dsl',
+
 ]
 
 MIDDLEWARE = [
@@ -80,23 +80,23 @@ WSGI_APPLICATION = 'config.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/5.1/ref/settings/#databases
 
-# DATABASES = {
-#     'default': {
-#         'ENGINE': 'django.db.backends.sqlite3',
-#         'NAME': BASE_DIR / 'db.sqlite3',
-#     }
-# }
-
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME': env("DB_NAME"),    # The name of the database you created
-        'USER': env("DB_USERNAME"),        # The PostgreSQL username
-        'PASSWORD': env("DB_PASSWORD"), # The user's password
-        'HOST': env("DB_HOST"),     # 'localhost' for local development
-        'PORT': env("DB_PORT"),          # The default PostgreSQL port
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
+
+# DATABASES = {
+#     'default': {
+#         'ENGINE': 'django.db.backends.postgresql',
+#         'NAME': env("DB_NAME"),    # The name of the database you created
+#         'USER': env("DB_USERNAME"),        # The PostgreSQL username
+#         'PASSWORD': env("DB_PASSWORD"), # The user's password
+#         'HOST': env("DB_HOST"),     # 'localhost' for local development
+#         'PORT': env("DB_PORT"),          # The default PostgreSQL port
+#     }
+# }
 
 
 # Password validation
@@ -171,11 +171,11 @@ SIMPLE_JWT = {
     "CHECK_USER_IS_ACTIVE": True,
 }
 
-ELASTICSEARCH_DSL = {
-    'default': {
-        'hosts': 'http://elasticsearch:9200',
-    }
-}
+# ELASTICSEARCH_DSL = {
+#     'default': {
+#         'hosts': 'http://elasticsearch:9200',
+#     }
+# }
 
 # Internationalization
 # https://docs.djangoproject.com/en/5.1/topics/i18n/
